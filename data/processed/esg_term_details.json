@@ -1,0 +1,998 @@
+{
+  "climate_action": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "climate change": 10,
+        "climate action": 1
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "climate change": 60,
+        "climate action": 7,
+        "climate emergency": 1,
+        "global warming": 3
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "climate change": 155,
+        "climate action": 5,
+        "global warming": 2
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "climate change": 182,
+        "climate action": 2,
+        "global warming": 3
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "climate change": 5
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "climate change": 30,
+        "climate action": 2,
+        "global warming": 1
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "climate change": 49,
+        "climate action": 2,
+        "global warming": 1
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "climate change": 33,
+        "climate action": 3,
+        "climate crisis": 1,
+        "global warming": 1
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "climate change": 41,
+        "climate action": 4,
+        "global warming": 1
+      }
+    }
+  ],
+  "carbon_terminology": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "net zero": 1,
+        "decarbonization": 1
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "net zero": 6,
+        "carbon footprint": 1,
+        "decarbonization": 1,
+        "carbon emissions": 1
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "net zero": 9,
+        "carbon footprint": 5,
+        "decarbonization": 2
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "net zero": 8,
+        "carbon footprint": 10
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {}
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "net zero": 9,
+        "decarbonization": 2,
+        "carbon emissions": 2
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "net zero": 3,
+        "carbon footprint": 1,
+        "decarbonization": 1
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "carbon footprint": 5
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "net zero": 5,
+        "carbon footprint": 1,
+        "low carbon": 1,
+        "carbon emissions": 2
+      }
+    }
+  ],
+  "circular_economy": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "circular economy": 2,
+        "recycling": 1,
+        "circularity": 6
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "circular economy": 11,
+        "recycling": 47,
+        "recycled materials": 4,
+        "circularity": 23
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "circular economy": 53,
+        "circular fashion": 3,
+        "recycling": 44,
+        "recycled materials": 5,
+        "circularity": 29
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "circular economy": 83,
+        "circular fashion": 2,
+        "recycling": 29,
+        "recycled materials": 5,
+        "circularity": 34
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "circular economy": 2,
+        "recycling": 2
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "circular economy": 12,
+        "circular fashion": 5,
+        "circular design": 2,
+        "recycling": 51,
+        "recycled materials": 5,
+        "circularity": 42
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "circular economy": 3,
+        "recycling": 7,
+        "recycled materials": 1,
+        "circularity": 7
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "circular economy": 27,
+        "circular fashion": 9,
+        "circular design": 2,
+        "recycling": 74,
+        "recycled materials": 6,
+        "circularity": 64
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "circular economy": 7,
+        "circular design": 1,
+        "recycling": 10,
+        "recycled materials": 5,
+        "circularity": 18
+      }
+    }
+  ],
+  "sustainability_framing": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "sustainability": 99,
+        "sustainable development": 9,
+        "sustainable": 23,
+        "responsible": 23,
+        "ethical": 6
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "sustainability": 303,
+        "sustainable development": 17,
+        "sustainable": 136,
+        "responsible": 186,
+        "ethical": 68
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "sustainability": 424,
+        "sustainable development": 21,
+        "sustainable": 149,
+        "responsible": 154,
+        "ethical": 79
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "sustainability": 806,
+        "sustainable development": 19,
+        "sustainable": 96,
+        "responsible": 187,
+        "ethical": 58
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "sustainability": 48,
+        "sustainable development": 1,
+        "sustainable": 5,
+        "responsible": 6
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "sustainability": 259,
+        "sustainable development": 34,
+        "sustainable": 229,
+        "responsible": 67,
+        "ethical": 13
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "sustainability": 219,
+        "sustainable development": 8,
+        "sustainable": 96,
+        "responsible": 156,
+        "ethical": 47
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "sustainability": 269,
+        "sustainable development": 29,
+        "sustainable": 187,
+        "responsible": 146,
+        "ethical": 33
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "sustainability": 186,
+        "sustainable development": 18,
+        "sustainable": 146,
+        "responsible": 121,
+        "ethical": 20
+      }
+    }
+  ],
+  "compliance_language": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "compliance": 26,
+        "regulatory": 7,
+        "mandatory": 7,
+        "requirement": 2,
+        "regulation": 3,
+        "legislation": 7,
+        "law": 5
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "compliance": 464,
+        "regulatory": 45,
+        "mandatory": 18,
+        "requirement": 12,
+        "regulation": 32,
+        "legislation": 39,
+        "directive": 9,
+        "law": 43
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "compliance": 596,
+        "regulatory": 52,
+        "mandatory": 21,
+        "requirement": 12,
+        "regulation": 52,
+        "legislation": 43,
+        "directive": 20,
+        "law": 53
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "compliance": 609,
+        "regulatory": 55,
+        "mandatory": 43,
+        "requirement": 12,
+        "regulation": 94,
+        "legislation": 37,
+        "directive": 26,
+        "law": 61
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "compliance": 16,
+        "regulatory": 9,
+        "mandatory": 10,
+        "requirement": 2,
+        "regulation": 7,
+        "legislation": 7,
+        "directive": 1,
+        "law": 6
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "compliance": 85,
+        "regulatory": 12,
+        "mandatory": 28,
+        "requirement": 6,
+        "regulation": 7,
+        "legislation": 33,
+        "law": 7
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "compliance": 523,
+        "regulatory": 41,
+        "mandatory": 12,
+        "requirement": 10,
+        "regulation": 47,
+        "legislation": 24,
+        "directive": 5,
+        "law": 50
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "compliance": 194,
+        "regulatory": 12,
+        "mandatory": 3,
+        "requirement": 1,
+        "regulation": 4,
+        "legislation": 22,
+        "law": 4
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "compliance": 222,
+        "regulatory": 30,
+        "mandatory": 29,
+        "requirement": 6,
+        "regulation": 5,
+        "legislation": 20,
+        "law": 9
+      }
+    }
+  ],
+  "voluntary_leadership": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "leadership": 3,
+        "pioneering": 1,
+        "leading": 1,
+        "innovation": 25,
+        "ambitious": 2
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "leadership": 19,
+        "pioneering": 2,
+        "leading": 20,
+        "innovation": 50,
+        "ambitious": 7,
+        "transformative": 1
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "leadership": 14,
+        "pioneering": 2,
+        "leading": 16,
+        "first to": 1,
+        "innovation": 73,
+        "ambitious": 11,
+        "transformative": 5
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "leadership": 19,
+        "leading": 21,
+        "innovation": 63,
+        "ambitious": 6,
+        "transformative": 6
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "leadership": 1,
+        "innovation": 11,
+        "ambitious": 1,
+        "transformative": 1
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "leadership": 16,
+        "pioneering": 2,
+        "leading": 28,
+        "first to": 1,
+        "innovation": 87,
+        "ambitious": 13,
+        "transformative": 2
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "leadership": 12,
+        "leading": 10,
+        "innovation": 25,
+        "ambitious": 7
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "leadership": 11,
+        "pioneering": 3,
+        "leading": 13,
+        "innovation": 96,
+        "ambitious": 12,
+        "transformative": 1
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "leadership": 10,
+        "pioneering": 3,
+        "leading": 10,
+        "first to": 3,
+        "innovation": 23,
+        "ambitious": 11,
+        "transformative": 1
+      }
+    }
+  ],
+  "science_based": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "scientific": 1
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "science-based": 7,
+        "scientific": 4,
+        "paris agreement": 6,
+        "1.5\u00b0C": 3,
+        "IPCC": 6
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "science-based": 2,
+        "evidence-based": 1,
+        "scientific": 6,
+        "paris agreement": 8,
+        "IPCC": 5
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "science-based": 5,
+        "scientific": 6,
+        "paris agreement": 12,
+        "IPCC": 6
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {}
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "scientific": 12,
+        "paris agreement": 3,
+        "1.5\u00b0C": 3,
+        "IPCC": 1
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "1.5\u00b0C": 1,
+        "IPCC": 2
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "science-based": 6,
+        "scientific": 9,
+        "paris agreement": 5
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "science-based": 2,
+        "scientific": 13,
+        "paris agreement": 2,
+        "IPCC": 3
+      }
+    }
+  ],
+  "stakeholder_engagement": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "stakeholder": 11,
+        "collaboration": 24,
+        "partnership": 7,
+        "engagement": 12,
+        "dialogue": 7,
+        "transparency": 10
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "stakeholder": 17,
+        "collaboration": 78,
+        "partnership": 35,
+        "engagement": 32,
+        "consultation": 4,
+        "dialogue": 28,
+        "transparency": 54
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "stakeholder": 12,
+        "collaboration": 125,
+        "partnership": 29,
+        "engagement": 36,
+        "consultation": 4,
+        "dialogue": 54,
+        "transparency": 80
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "stakeholder": 53,
+        "collaboration": 99,
+        "partnership": 22,
+        "engagement": 49,
+        "consultation": 8,
+        "dialogue": 83,
+        "transparency": 77
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "collaboration": 3,
+        "partnership": 5,
+        "engagement": 1,
+        "transparency": 4
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "stakeholder": 19,
+        "collaboration": 103,
+        "partnership": 49,
+        "engagement": 29,
+        "consultation": 1,
+        "dialogue": 34,
+        "transparency": 30
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "stakeholder": 14,
+        "collaboration": 13,
+        "partnership": 7,
+        "engagement": 25,
+        "consultation": 2,
+        "dialogue": 14,
+        "transparency": 27
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "stakeholder": 42,
+        "collaboration": 126,
+        "partnership": 23,
+        "engagement": 27,
+        "consultation": 3,
+        "dialogue": 97,
+        "transparency": 47
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "stakeholder": 19,
+        "collaboration": 50,
+        "partnership": 28,
+        "engagement": 19,
+        "consultation": 1,
+        "dialogue": 10,
+        "transparency": 26
+      }
+    }
+  ],
+  "supply_chain": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "supply chain": 26,
+        "supplier": 8,
+        "value chain": 17,
+        "traceability": 1
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "supply chain": 128,
+        "supplier": 47,
+        "value chain": 39,
+        "upstream": 8,
+        "downstream": 3,
+        "tier 1": 10,
+        "traceability": 29
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "supply chain": 188,
+        "supplier": 91,
+        "value chain": 81,
+        "upstream": 8,
+        "downstream": 5,
+        "tier 1": 9,
+        "traceability": 38
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "supply chain": 261,
+        "supplier": 40,
+        "value chain": 242,
+        "upstream": 14,
+        "downstream": 16,
+        "traceability": 48
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "supply chain": 9,
+        "supplier": 3,
+        "value chain": 8
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "supply chain": 138,
+        "supplier": 26,
+        "value chain": 41,
+        "upstream": 3,
+        "traceability": 53
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "supply chain": 43,
+        "supplier": 26,
+        "value chain": 24,
+        "upstream": 4,
+        "downstream": 3,
+        "tier 1": 10,
+        "traceability": 8
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "supply chain": 176,
+        "supplier": 12,
+        "value chain": 53,
+        "upstream": 3,
+        "traceability": 16
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "supply chain": 139,
+        "supplier": 51,
+        "value chain": 48,
+        "upstream": 1,
+        "tier 1": 10,
+        "traceability": 49
+      }
+    }
+  ],
+  "social_justice": [
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_150p_page_1_150.pdf",
+      "terms": {
+        "human rights": 38,
+        "gender equality": 4,
+        "diversity": 27,
+        "inclusion": 20,
+        "equity": 79
+      }
+    },
+    {
+      "year": 2022,
+      "document": "Inditex-group-annual-report-2022_370p_page_151_520.pdf",
+      "terms": {
+        "living wage": 3,
+        "human rights": 37,
+        "gender equality": 17,
+        "diversity": 146,
+        "inclusion": 78,
+        "equity": 12
+      }
+    },
+    {
+      "year": 2023,
+      "document": "Inditex_Group_Annual_Accounts_2023.pdf",
+      "terms": {
+        "living wage": 1,
+        "human rights": 91,
+        "gender equality": 21,
+        "diversity": 172,
+        "inclusion": 99,
+        "equity": 96
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_414p_page_100_514.pdf",
+      "terms": {
+        "living wage": 1,
+        "human rights": 155,
+        "gender equality": 13,
+        "diversity": 154,
+        "inclusion": 107,
+        "equity": 11
+      }
+    },
+    {
+      "year": 2024,
+      "document": "Inditex_Group_Annual_Report_2024_99p_page_1_99.pdf",
+      "terms": {
+        "human rights": 1,
+        "diversity": 13,
+        "inclusion": 7,
+        "equity": 83
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_1_422.pdf",
+      "terms": {
+        "living wage": 3,
+        "human rights": 69,
+        "gender equality": 16,
+        "diversity": 81,
+        "inclusion": 81,
+        "equity": 87
+      }
+    },
+    {
+      "year": 2021,
+      "document": "annual_report_2021_422p_page_423_844.pdf",
+      "terms": {
+        "human rights": 18,
+        "gender equality": 3,
+        "diversity": 109,
+        "inclusion": 20,
+        "equity": 9
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_1_299 (1).pdf",
+      "terms": {
+        "living wage": 3,
+        "human rights": 51,
+        "gender equality": 30,
+        "diversity": 112,
+        "inclusion": 95,
+        "equity": 5
+      }
+    },
+    {
+      "year": 2020,
+      "document": "inditex 2020_299p_page_300_598.pdf",
+      "terms": {
+        "living wage": 1,
+        "human rights": 66,
+        "gender equality": 7,
+        "diversity": 28,
+        "inclusion": 19,
+        "equity": 80
+      }
+    }
+  ]
+}

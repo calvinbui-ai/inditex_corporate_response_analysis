@@ -1,0 +1,14 @@
+category,keyword,from_year,to_year,previous_strength,current_strength,change_type
+water,water efficiency,2021,2022,weak,moderate,strengthened
+climate,decarbonization,2021,2022,weak,moderate,strengthened
+climate,decarbonization,2022,2023,moderate,weak,weakened
+climate,net zero,2020,2021,weak,moderate,strengthened
+climate,net zero,2023,2024,moderate,weak,weakened
+climate,emissions reduction,2021,2022,moderate,weak,weakened
+climate,emissions reduction,2022,2023,weak,moderate,strengthened
+climate,emissions reduction,2023,2024,moderate,weak,weakened
+climate,SBT,2020,2021,moderate,weak,weakened
+climate,SBT,2022,2023,weak,moderate,strengthened
+climate,paris agreement,2022,2023,moderate,weak,weakened
+climate,science-based target,2022,2024,moderate,weak,weakened
+chemicals,chemical management,2022,2023,strong,weak,weakened
